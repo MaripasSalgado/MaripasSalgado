@@ -11,7 +11,7 @@ I spent two years as a Level 1 → Level 2 Technical Support Engineer working wi
 
 ## 🛠️ Tech I work with
 - **Data:** SQL, SQL Server, PostgreSQL, R (learning)
-- **Cloud & support:** Microsoft Azure, IIS, PowerShell, ServiceNow, Jira, Azure DevOps
+- **Cloud & support:** Microsoft Azure, IIS, PowerShell, ServiceNow, Jira
 - **Development:** TypeScript, Next.js, Vue.js, C#, ASP.NET Core, Git/GitHub
 
 ## 📌 Featured projects
